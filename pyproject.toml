@@ -67,6 +67,10 @@ Documentation = "https://nichepca.readthedocs.io/"
 Homepage = "https://github.com/imsb-uke/nichepca"
 Source = "https://github.com/imsb-uke/nichepca"
 
+# Fixed soupsieve versions (>=4) require Python 3.11.5
+[tool.uv.dependency-groups]
+doc = { requires-python = ">=3.11.5" }
+
 [tool.hatch.envs.default]
 installer = "uv"
 dependency-groups = [ "dev" ]
