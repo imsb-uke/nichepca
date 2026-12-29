@@ -29,7 +29,8 @@ dependencies = [
   "numpy",
   "scanpy (>=1.11.4,<2.0.0)",
   "session-info2",
-  "torch (>=2.8,<3.0.0)",
+  # torch 2.16 removed torch.jit.script, which torch-geometric 2.8.1 still needs at import
+  "torch (>=2.8,<2.16)",
   "torch-geometric (>=2.6.1,<3.0.0)",
 ]
 
@@ -67,9 +68,9 @@ Documentation = "https://nichepca.readthedocs.io/"
 Homepage = "https://github.com/imsb-uke/nichepca"
 Source = "https://github.com/imsb-uke/nichepca"
 
-# Fixed soupsieve versions (>=4) require Python 3.11.5
+# Fixed docutils versions (>=0.23.1) need Sphinx 9.2, which requires a newer Python than the package
 [tool.uv.dependency-groups]
-doc = { requires-python = ">=3.11.5" }
+doc = { requires-python = ">=3.13" }
 
 [tool.hatch.envs.default]
 installer = "uv"
