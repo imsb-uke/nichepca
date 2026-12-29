@@ -2774,7 +2774,7 @@ doc = ">=3.13"
 requires-dist = [
     { name = "harmonypy", specifier = ">=0.0.10,<0.0.11" },
     { name = "leidenalg", specifier = ">=0.10.2,<0.11.0" },
-    { name = "numpy" },
+    { name = "numpy", specifier = "<2.6" },
     { name = "scanpy", specifier = ">=1.11.4,<2.0.0" },
     { name = "session-info2" },
     { name = "torch", specifier = ">=2.8,<2.16" },

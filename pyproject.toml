@@ -26,7 +26,8 @@ classifiers = [
 dependencies = [
   "harmonypy (>=0.0.10,<0.0.11)",
   "leidenalg (>=0.10.2,<0.11.0)",
-  "numpy",
+  # numpy 2.6 removed a private import that scanpy 1.13.1 still uses
+  "numpy<2.6",
   "scanpy (>=1.11.4,<2.0.0)",
   "session-info2",
   # torch 2.16 removed torch.jit.script, which torch-geometric 2.8.1 still needs at import
